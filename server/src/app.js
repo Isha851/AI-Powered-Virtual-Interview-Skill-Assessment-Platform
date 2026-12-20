@@ -8,6 +8,7 @@ const app = express();
 const allowedOrigins = [
   'http://localhost:5173', 
   'https://ai-mock-interview-assistant-swart.vercel.app', 
+  ...(process.env.CLIENT_URL ? [process.env.CLIENT_URL] : []),
 ];
 
 app.use(

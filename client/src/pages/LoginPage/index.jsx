@@ -2,10 +2,10 @@
 // Enhanced LoginPage - Premium Landing (800+ lines)
 // ============================================
 
-import { useState, useContext } from 'react';
+import { useState, useContext, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { AuthContext } from '../../context/AuthContext.jsx';
-import { register, emailLogin } from '../../services/authService.js';
+import { register, emailLogin, githubLogin, getMe } from '../../services/authService.js';
 import {
   BsCameraVideo,
   BsMicFill,
@@ -22,6 +22,7 @@ import {
   BsPlayCircleFill,
   BsAwardFill,
   BsLightningChargeFill,
+  BsGithub,
 } from 'react-icons/bs';
 import toast from 'react-hot-toast';
 import './index.css';
@@ -41,6 +42,32 @@ function LoginPage() {
 
   const { login } = useContext(AuthContext);
   const navigate = useNavigate();
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const githubToken = params.get('githubToken');
+    const githubError = params.get('githubError');
+
+    if (githubToken) {
+      localStorage.setItem('token', githubToken);
+      getMe()
+        .then((userData) => {
+          login(githubToken, userData);
+          toast.success('Signed in with GitHub!');
+          navigate('/');
+        })
+        .catch(() => {
+          localStorage.removeItem('token');
+          toast.error('GitHub sign-in could not be completed.');
+        });
+    } else if (githubError) {
+      toast.error(githubError);
+    }
+
+    if (githubToken || githubError) {
+      window.history.replaceState({}, document.title, '/login');
+    }
+  }, []);
 
   const isStrongPassword = (password) => {
     return (
@@ -464,6 +491,16 @@ function LoginPage() {
                   : '🔑 Sign In'}
               </button>
             </form>
+
+            <button
+              type="button"
+              className="github-signin-btn"
+              onClick={githubLogin}
+              disabled={loading}
+            >
+              <BsGithub />
+              Continue with GitHub
+            </button>
 
             <div className="modal-footer">
               {isSignUp ? (

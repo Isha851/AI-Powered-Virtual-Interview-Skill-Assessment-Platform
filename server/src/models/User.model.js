@@ -2,7 +2,7 @@
 // User.model.js - User Database Schema
 // ============================================
 // Defines what a "User" looks like in our database.
-// Users sign in via email/password.
+// Users can sign in via email/password or GitHub.
 // Reference: mongoose.Schema, mongoose.model - reference-mongodb.md
 // ============================================
 
@@ -29,7 +29,14 @@ const userSchema = new mongoose.Schema(
     // Hashed password
     password: {
       type: String,
-      required: [true, 'Password is required'],
+      required: false,
+    },
+
+    // GitHub OAuth identity
+    githubId: {
+      type: String,
+      unique: true,
+      sparse: true,
     },
 
     // URL to the user's profile picture

@@ -26,4 +26,8 @@ const logout = async () => {
   return response.data;
 };
 
-export { register, emailLogin, getMe, logout };
+const githubLogin = () => {
+  window.location.assign(`${API.defaults.baseURL}/auth/github`);
+};
+
+export { register, emailLogin, getMe, logout, githubLogin };

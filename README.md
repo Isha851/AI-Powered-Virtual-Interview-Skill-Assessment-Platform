@@ -218,6 +218,19 @@ ASSEMBLYAI_API_KEY=your_assemblyai_key
 MURF_API_KEY=your_murf_key
 ```
 
+#### GitHub Sign-In
+
+1. Create an OAuth App at <https://github.com/settings/developers>.
+2. Set the callback URL to `http://localhost:5000/api/auth/github/callback` for local development.
+3. Add these values to `server/.env`:
+```env
+CLIENT_URL=http://localhost:5173
+GITHUB_CLIENT_ID=your-github-oauth-client-id
+GITHUB_CLIENT_SECRET=your-github-oauth-client-secret
+GITHUB_CALLBACK_URL=http://localhost:5000/api/auth/github/callback
+```
+For production, replace both URLs with the deployed frontend and backend URLs.
+
 **client/.env:**
 ```env
 VITE_API_URL=http://localhost:5000/api
