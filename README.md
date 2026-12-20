@@ -390,36 +390,43 @@ This experience improved my understanding of AI-assisted development, debugging,
 
 ## 📸 Screenshots and Demonstration
 
-Add actual screenshots of your running application in the `screenshots/` folder.
-
 ### 1. Home Page and Interview Selection
 
-![Home Page](screenshots/home.png)
+Users can select their preferred technical interview role.
 
-### 2. Resume Upload and Interview Setup
+![Home Page](screenshots/role-selection.png)
 
-![Interview Setup](screenshots/interview-setup.png)
+### 2. Interview Difficulty Selection
+
+Users can choose Starter, Standard, or Advanced difficulty.
+
+![Interview Setup](screenshots/difficulty-selection.png)
 
 ### 3. Live Voice Interview with Natalie
+
+Candidates can interact with Natalie using voice or text.
 
 ![Voice Interview](screenshots/voice-interview.png)
 
 ### 4. Coding Environment
 
-![Code Editor](screenshots/code-editor.png)
+Candidates can solve programming challenges using the integrated code editor.
+
+![Coding Environment](screenshots/coding-environment.png)
 
 ### 5. AI Feedback and Scorecard
 
-![Feedback](screenshots/feedback.png)
+Candidates receive AI-generated scores and personalized feedback.
 
-### 6. Interview History
+![AI Feedback](screenshots/ai-feedback.png)
+
+### 6. Interview History and Dashboard
+
+Users can track their interview statistics and review recent attempts.
 
 ![Interview History](screenshots/interview-history.png)
 
-### Live Application
 
-- [Try the deployed application](https://ai-mock-interview.netlify.app/)
-- [Alternative deployment URL](https://ai-mock-interview-assistant-swart.vercel.app/)
 
 ---
 
