@@ -1,62 +1,143 @@
-# AI Mock Interview Platform 🚀
+# AI-Powered Virtual Interview & Skill Assessment Platform 🚀
 
-[![React](https://img.shields.io/badge/React-19-blue?logo=react)](https://react.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-20-green?logo=node.js)](https://nodejs.org/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-7-green?logo=mongodb)](https://mongodb.com/)
-[![Vite](https://img.shields.io/badge/Vite-6-orange?logo=vite)](https://vitejs.dev/)
+An AI-powered full-stack mock interview platform designed to simulate real-world technical interviews through personalized questions, voice-based conversations, coding challenges, resume analysis, and intelligent performance evaluation.
 
-## 🌟 Overview
-A full-stack AI-powered mock interview platform that simulates real interviews with an AI interviewer named **\"Natalie\"**. Features voice conversations, code evaluation, resume analysis, personalized questions, instant feedback, and interview history.
+The platform features an AI interviewer named **Natalie**, who interacts with candidates, evaluates their responses, and provides instant feedback to help them improve their interview skills.
 
-## ✨ Features
-- **🔐 User Authentication** (JWT-based)
-- **📄 Resume Upload & Analysis** (PDF parsing + AI insights)
-- **🎯 Role-Based Interviews** (Software Engineer, Data Scientist, etc.)
-- **🎤 Live Voice Conversations** (STT via AssemblyAI, TTS via Murf.ai)
-- **💻 Code Editor** (Monaco Editor with submission/evaluation)
-- **🧠 AI-Powered** (Google Gemini for questions, feedback, scoring)
-- **📊 Detailed Feedback & Scores**
-- **📈 Interview History** (CRUD operations)
-- **📱 Fully Responsive** (Mobile-first design, works on phones/tablets)
+---
 
+## 🌟 Key Features
 
+### 🔐 1. User Authentication
+- Secure user registration and login.
+- JWT-based authentication.
+- Protected routes and user-specific interview history.
 
-## 🚀 Demo & Screenshots
+### 📄 2. Resume Analysis
+- Upload resumes in PDF format.
+- Extract relevant information from uploaded resumes.
+- Generate personalized interview questions based on resume content.
+- Identify relevant skills and experience.
 
-### Live Demo
-🔗 [Try Live Demo](https://ai-mock-interview.netlify.app)  
-🌐 **Website:** https://ai-mock-interview.netlify.app *(Deploy your own or use this demo)*
+### 🎯 3. Personalized Mock Interviews
+- Role-based interviews for different technical positions.
+- Select interview difficulty levels.
+- Generate dynamic interview questions using Google Gemini AI.
+- Simulate real-world interview scenarios with AI interviewer Natalie.
 
-### Screenshots
+### 🎤 4. Voice-Based Interview
+- Interactive voice conversations with the AI interviewer.
+- Speech-to-Text using AssemblyAI.
+- Text-to-Speech using Murf.ai.
+- Realistic conversational interview experience.
 
-#### 1. Home & Interview Selection
-![Home Page](https://via.placeholder.com/800x400/4F46E5/FFFFFF?text=Home+%26+Interview+Selection)
-*Browse roles, difficulties, upload resume*
+### 💻 5. Live Coding Environment
+- Integrated Monaco Code Editor.
+- Solve programming questions during interviews.
+- Submit code for AI-powered evaluation.
+- Receive feedback on coding solutions.
 
-#### 2. Live Voice Interview with Natalie
-![Interview Page](https://via.placeholder.com/800x400/10B981/FFFFFF?text=Live+Voice+Interview)
-*Real-time voice conversation, code challenges*
+### 🧠 6. AI-Powered Evaluation
+- Evaluate technical and behavioral responses.
+- Generate performance scores.
+- Provide detailed feedback and improvement suggestions.
+- Identify strengths and weaknesses.
 
-#### 3. Detailed Feedback & Scorecard
-![Feedback Page](https://via.placeholder.com/800x400/F59E0B/FFFFFF?text=AI+Feedback+%26+Scores)
-*Instant evaluation, improvement tips, history*
+### 📊 7. Interview History & Dashboard
+- Save completed interview sessions.
+- View previous interview attempts.
+- Track interview scores and feedback.
+- Delete interview history when required.
 
-*Replace placeholders with actual screenshots/GIFs using tools like [ScreenToGif](https://www.screentogif.com/) or cloud storage (Imgur/Google Drive).*
+### 📱 8. Responsive Interface
+- Modern and user-friendly interface.
+- Responsive design for desktop, tablet, and mobile devices.
 
-## 📁 File Structure
+---
 
+## 🛠️ Technologies Used
 
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, Vite 6, React Router 7 |
+| Styling / UI | CSS |
+| Backend | Node.js 20, Express 5 |
+| Database | MongoDB 7, Mongoose 9 |
+| Authentication | JWT |
+| AI Integration | Google Gemini API |
+| Speech-to-Text | AssemblyAI |
+| Text-to-Speech | Murf.ai |
+| Code Editor | Monaco Editor |
+| File Upload | Multer |
+| Notifications | React Hot Toast |
+| Version Control | Git, GitHub |
+
+---
+
+## 🏗️ Application Architecture
+
+The application follows a client-server architecture with separate frontend and backend layers.
+
+### Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[Node.js / Express API]
+    C --> D[JWT Authentication]
+    C --> E[Application Services]
+    E --> F[(MongoDB Database)]
+    E --> G[Google Gemini AI]
+    E --> H[AssemblyAI]
+    E --> I[Murf.ai]
+    E --> J[Resume Processing]
+    E --> K[Code Evaluation]
+    G --> L[Interview Feedback]
+    H --> L
+    I --> M[AI Voice Response]
+    K --> L
+    L --> B
 ```
-AI Mock Interview Platform Prefilled Code/
-├── client/                          # React + Vite Frontend
+
+### Architecture Components
+
+**1. Frontend Layer**
+- Built using React and Vite.
+- Provides authentication, resume upload, interview setup, voice interaction, coding environment, and feedback pages.
+- Communicates with backend APIs.
+
+**2. Backend Layer**
+- Developed using Node.js and Express.js.
+- Handles authentication, interview management, resume processing, and API requests.
+- Uses controllers, routes, middleware, and services for modular development.
+
+**3. Database Layer**
+- MongoDB stores user information, resume details, and interview history.
+- Mongoose manages database schemas and operations.
+
+**4. AI Integration Layer**
+- Google Gemini generates interview questions and evaluates candidate responses.
+- AssemblyAI converts speech into text.
+- Murf.ai generates AI voice responses for Natalie.
+
+---
+
+## 📁 Project Structure
+
+```text
+AI-Powered-Virtual-Interview-Skill-Assessment-Platform/
+│
+├── client/
 │   ├── index.html
 │   ├── package.json
 │   ├── vite.config.js
+│   │
 │   └── src/
 │       ├── App.jsx
 │       ├── App.css
 │       ├── main.jsx
-│       ├── components/              # Reusable UI Components
+│       │
+│       ├── components/
 │       │   ├── AudioPlayer/
 │       │   ├── CodeEditor/
 │       │   ├── ConversationalMic/
@@ -64,303 +145,405 @@ AI Mock Interview Platform Prefilled Code/
 │       │   ├── Navbar/
 │       │   ├── ProtectedRoute/
 │       │   └── ScoreCard/
-│       ├── constants/               # App constants
-│       │   ├── difficulty.js
-│       │   ├── roles.js
-│       │   └── scoreColors.js
-│       ├── context/                 # React Context
-│       │   └── AuthContext.jsx
-│       ├── pages/                   # Page components
+│       │
+│       ├── constants/
+│       ├── context/
+│       ├── pages/
 │       │   ├── FeedbackPage/
 │       │   ├── HistoryPage/
 │       │   ├── HomePage/
 │       │   ├── InterviewPage/
 │       │   └── InterviewSetupPage/
-│       └── services/                # API calls
+│       │
+│       └── services/
 │           ├── api.js
 │           ├── authService.js
 │           ├── historyService.js
 │           └── interviewService.js
-├── server/                          # Node.js + Express Backend
-│   ├── .gitignore
+│
+├── server/
 │   ├── package.json
-│   ├── server.js                    # Entry point
+│   ├── server.js
+│   │
 │   └── src/
-│       ├── app.js                   # Express app config
-│       ├── config/                  # Configs
-│       │   ├── db.config.js
-│       │   └── gemini.config.js
-│       ├── constants/               # Prompts & constants
-│       │   └── prompts.js
-│       ├── controllers/             # Route handlers
-│       │   ├── auth.controller.js
-│       │   ├── history.controller.js
-│       │   ├── interview.controller.js
-│       │   └── resume.controller.js
-│       ├── middleware/              # Custom middleware
-│       │   ├── auth.middleware.js
-│       │   ├── error.middleware.js
-│       │   └── upload.middleware.js
-│       ├── models/                  # Mongoose schemas
-│       │   ├── Interview.model.js
-│       │   ├── Resume.model.js
-│       │   └── User.model.js
-│       ├── routes/                  # API routes
-│       │   ├── auth.routes.js
-│       │   ├── history.routes.js
-│       │   ├── interview.routes.js
-│       │   ├── resume.routes.js
-│       │   └── index.js
-│       ├── services/                # Business logic
-│       │   ├── assemblyai.service.js
-│       │   ├── auth.service.js
-│       │   ├── gemini.service.js
-│       │   ├── history.service.js
-│       │   ├── interview.service.js
-│       │   ├── murf.service.js
-│       │   └── resume.service.js
-│       └── utils/                   # Helpers
-│           ├── jwt.utils.js
-│           └── prompts.utils.js
+│       ├── app.js
+│       ├── config/
+│       ├── constants/
+│       ├── controllers/
+│       ├── middleware/
+│       ├── models/
+│       ├── routes/
+│       ├── services/
+│       └── utils/
+│
+└── README.md
 ```
 
+---
 
+## ⚙️ Installation and Setup
 
-## ☁️ Deployment
-
-### Client (Frontend) - Vercel/Netlify
-1. Push `client/` to GitHub.
-2. Connect to [Vercel](https://vercel.com) or [Netlify](https://netlify.com).
-3. Set env var `VITE_API_URL=https://your-backend-url/api`.
-4. Deploy → Get frontend URL.
-
-### Server (Backend) - Render Railway
-1. Push `server/` to GitHub.
-2. Connect to [Render](https://render.com) (Web Service).
-3. Build: `npm install`
-4. Start: `npm start`
-5. Env vars: `MONGO_URI`, `JWT_SECRET`, all API keys.
-6. Auto-deploys on git push.
-
-### Database - MongoDB Atlas
-1. [MongoDB Atlas](https://mongodb.com/atlas) → New Cluster (free M0).
-2. Get connection string → Update `MONGO_URI`.
-3. Add Network Access (0.0.0.0/0 for dev).
-
-### Full Production Flow
-```
-GitHub (client/server) → Vercel (client) + Render (server) + Atlas (DB)
-```
-**Update client `VITE_API_URL` to production backend URL post-deploy.**
-
-*Pro tip: Use GitHub Actions for CI/CD automation.*
-
-## 🛠️ Tech Stack
-
-
-
-### Frontend
-- **React 19** + **React Router 7**
-- **Vite 6** (build tool)
-- **Monaco Editor** (code editing)
-- **react-hot-toast** (notifications)
-
-### Backend
-- **Node.js 20** + **Express 5**
-- **MongoDB 7** + **Mongoose 9**
-- **JWT** (auth)
-- **Multer** (file uploads)
-
-### AI/ML Services
-| Service | Purpose | API Key Env Var |
-|---------|---------|-----------------|
-| Google Gemini | Question generation, evaluation, feedback | `GEMINI_API_KEY` |
-| AssemblyAI | Speech-to-Text (transcription) | `ASSEMBLYAI_API_KEY` |
-| Murf.ai | Text-to-Speech (AI voice) | `MURF_API_KEY` |
-
-## 🚀 Quick Start
+Follow these steps to run the application locally.
 
 ### Prerequisites
-1. **Node.js 20+**
-2. **MongoDB** (local or Atlas)
-3. **API Keys**: Gemini, AssemblyAI, Murf.ai
-4. **Git**
 
-### 1. Clone & Install
+Install the following before starting:
+
+- Node.js 20 or above
+- npm
+- MongoDB (local installation or MongoDB Atlas)
+- Git
+- Google Gemini API Key
+- AssemblyAI API Key
+- Murf.ai API Key
+
+### Step 1: Clone the Repository
+
 ```bash
-git clone https://github.com/Nitish567478/AI-Mock-Interview-Assistant
-cd "AI Mock Interview Platform Prefilled Code"
+git clone https://github.com/Isha851/AI-Powered-Virtual-Interview-Skill-Assessment-Platform.git
 ```
 
-**Client:**
+Navigate to the project directory:
+
+```bash
+cd AI-Powered-Virtual-Interview-Skill-Assessment-Platform
+```
+
+### Step 2: Install Frontend Dependencies
+
 ```bash
 cd client
 npm install
 ```
 
-**Server:**
+### Step 3: Install Backend Dependencies
+
+Open another terminal:
+
 ```bash
-cd ../server
+cd AI-Powered-Virtual-Interview-Skill-Assessment-Platform/server
 npm install
 ```
 
-### 2. Environment Setup
-Copy `.env.example` to `.env` in both `client/` and `server/` (create if missing):
+### Step 4: Configure Environment Variables
 
-**server/.env:**
+Create a `.env` file inside the `server` directory.
+
+**server/.env**
+
 ```env
 NODE_ENV=development
 PORT=5000
+
 MONGO_URI=mongodb://localhost:27017/ai-mock-interview
-JWT_SECRET=your-super-secret-jwt-key
-GEMINI_API_KEY=your_gemini_key
-ASSEMBLYAI_API_KEY=your_assemblyai_key
-MURF_API_KEY=your_murf_key
-```
 
-#### GitHub Sign-In
+JWT_SECRET=your_super_secret_jwt_key
 
-1. Create an OAuth App at <https://github.com/settings/developers>.
-2. Set the callback URL to `http://localhost:5000/api/auth/github/callback` for local development.
-3. Add these values to `server/.env`:
-```env
+GEMINI_API_KEY=your_gemini_api_key
+
+ASSEMBLYAI_API_KEY=your_assemblyai_api_key
+
+MURF_API_KEY=your_murf_api_key
+
 CLIENT_URL=http://localhost:5173
-GITHUB_CLIENT_ID=your-github-oauth-client-id
-GITHUB_CLIENT_SECRET=your-github-oauth-client-secret
+
+GITHUB_CLIENT_ID=your_github_client_id
+
+GITHUB_CLIENT_SECRET=your_github_client_secret
+
 GITHUB_CALLBACK_URL=http://localhost:5000/api/auth/github/callback
 ```
-For production, replace both URLs with the deployed frontend and backend URLs.
 
-**client/.env:**
+Create another `.env` file inside the `client` directory.
+
+**client/.env**
+
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
 
-### 3. Run Development Servers
-**Terminal 1 (Server):**
+Replace the placeholder values with your actual API credentials.
+
+**Important:** Never upload `.env` files or API keys to GitHub.
+
+### Step 5: Start the Backend Server
+
+From the server directory:
+
 ```bash
-cd server
 npm run dev
-# Server running on http://localhost:5000
 ```
 
-**Terminal 2 (Client):**
+Backend server:
+
+```text
+http://localhost:5000
+```
+
+### Step 6: Start the Frontend Application
+
+From the client directory, open another terminal:
+
 ```bash
-cd client
 npm run dev
-# Client running on http://localhost:5173
 ```
 
-### 4. Usage
-1. Register/Login
-2. Upload resume + select role/difficulty
-3. Start interview (voice/text/code)
-4. Get AI feedback & save to history
+Frontend application:
 
-## 🌐 API Endpoints
-| Method | Endpoint | Description | Auth |
-|--------|----------|-------------|------|
-| POST | `/api/auth/register` | User registration | - |
-| POST | `/api/auth/login` | User login | - |
-| POST | `/api/interview/start` | Start new interview | ✅ |
-| POST | `/api/interview/:id/speak` | Submit voice answer | ✅ |
-| POST | `/api/interview/:id/code` | Submit code | ✅ |
-| POST | `/api/interview/:id/end` | End interview | ✅ |
-| GET | `/api/history` | Get interview history | ✅ |
-| DELETE | `/api/history/:id` | Delete interview | ✅ |
-
-## 🤖 AI Workflow
-1. **Resume Analysis** → Personalized questions
-2. **Voice Input** → AssemblyAI transcribes → Gemini evaluates
-3. **Code Submission** → Gemini reviews
-4. **Feedback Generation** → Scores + improvement tips
-5. **TTS Response** → Murf.ai generates Natalie\'s voice
-
-## 🧪 Testing
-```bash
-# Client (Vite test runner if configured)
-cd client
-npm test
-
-# Server (add Jest/Supertest)
-npm test
+```text
+http://localhost:5173
 ```
-
-
-
-## ❓ Troubleshooting
-
-| Issue | Possible Cause | Solution |
-|-------|----------------|----------|
-| **CORS errors** | Frontend can't reach backend | Add CORS middleware in `server/src/app.js`: `app.use(cors({origin: 'http://localhost:5173'}))` |
-| **API keys invalid** | Missing/incorrect env vars | Double-check `.env` files; restart server |
-| **AssemblyAI STT fails** | Poor audio/network | Check mic permissions; test with clear speech; verify `ASSEMBLYAI_API_KEY` |
-| **Murf TTS silent** | API rate limit/key issue | Check Murf dashboard; fallback to text responses |
-| **MongoDB connection failed** | Wrong URI/local service down | Use MongoDB Atlas; start local mongod |
-| **"Natalie not responding"** | Gemini prompt error | Check `GEMINI_API_KEY`; inspect server logs |
-| **Code editor blank** | Monaco import issue | `npm i @monaco-editor/react` in client |
-| **Build fails on deploy** | Missing env vars | Set all in platform dashboard (Vercel/Render) |
-| **Interview not saving** | Auth/JWT expired | Login again; extend JWT expiry in server |
-
-**Debug tips:**
-- Client: Open DevTools → Network tab
-- Server: `console.log` in services; use Postman for APIs
-- Logs: Check browser console + server terminal
-
-## 🔧 Environment Variables
-
-
-See `.env` examples above. Required for production.
-
-
-
-## 🗺️ Roadmap
-
-**✅ Implemented**
-- Voice interviews with AI Natalie
-- Resume analysis & personalized questions
-- Code evaluation with Monaco Editor
-- Real-time STT/TTS integration
-
-**🔄 In Progress**
-- Multi-language support (interview prompts)
-- Video recording (screen + webcam)
-
-**⏳ Planned Features**
-- [ ] Real-time collaborative interviews (mock panel)
-- [ ] Advanced analytics dashboard (progress over time)
-- [ ] Integration with LinkedIn/Indeed (job matching)
-- [ ] Custom interview templates (company-specific)
-- [ ] Mobile app (React Native)
-- [ ] Offline mode (local question cache)
-- [ ] Premium voices/personalities
-- [ ] Interview recording & playback
-
-**Contributions welcome for any of these!** 🚀
-
-## 📝 License
-MIT License - feel free to use and modify!
-
-## 🙌 Contributing
-1. Fork the repo
-2. Create feature branch
-3. Submit PR
-
-**Questions?** Open an issue!
 
 ---
 
-## 🎯 Best Wise Features Added 🚀
-- ✨ **Demo & Screenshots** - Visual walkthrough of all key screens
-- ☁️ **Production Deployment** - Step-by-step Vercel/Render/Atlas guides
-- ❓ **Troubleshooting Table** - Fix CORS, API, STT/TTS issues fast
-- 🗺️ **Roadmap Vision** - Future: collab interviews, mobile app, analytics
-- 📱 **Mobile-Optimized** - Fully responsive for phone/tablet practice
-- 🔧 **Debug Ready** - Pro tips for logs, Postman, DevTools
+## ▶️ How to Use the Application
 
-*Built with ❤️ for interview prep - BLACKBOXAI powered enhancements! 💎*
+1. Open the application in your browser.
+2. Register a new account or log in.
+3. Upload your resume in PDF format.
+4. Select your preferred interview role and difficulty level.
+5. Start the mock interview with Natalie.
+6. Answer questions using voice or the available interaction interface.
+7. Solve coding challenges using the integrated Monaco Editor.
+8. Submit your answers for AI evaluation.
+9. Receive performance scores, feedback, and improvement suggestions.
+10. Review your previous interview sessions in the interview history section.
 
+---
 
+## 🔌 API Endpoints
 
-**Website URL**: 🌐 https://ai-mock-interview-assistant-swart.vercel.app/
+The backend provides REST APIs for authentication, interviews, and interview history.
 
+| Method | Endpoint | Description | Authentication |
+|---|---|---|---|
+| POST | `/api/auth/register` | Register a new user | No |
+| POST | `/api/auth/login` | User login | No |
+| POST | `/api/interview/start` | Start a new interview | Yes |
+| POST | `/api/interview/:id/speak` | Submit voice answer | Yes |
+| POST | `/api/interview/:id/code` | Submit coding solution | Yes |
+| POST | `/api/interview/:id/end` | End an interview | Yes |
+| GET | `/api/history` | Retrieve interview history | Yes |
+| DELETE | `/api/history/:id` | Delete an interview record | Yes |
+
+---
+
+## 🤖 AI Workflow
+
+The platform integrates multiple AI services to deliver an interactive interview experience.
+
+**Step 1: Resume Analysis**
+
+The candidate uploads a resume. The application extracts relevant information and uses it to personalize interview questions.
+
+**Step 2: Question Generation**
+
+Google Gemini AI generates role-specific and difficulty-based interview questions.
+
+**Step 3: Voice Interaction**
+
+- AssemblyAI converts the candidate's spoken response into text.
+- Google Gemini evaluates the response.
+- Murf.ai generates a spoken response for the AI interviewer Natalie.
+
+**Step 4: Coding Evaluation**
+
+The candidate solves programming questions using Monaco Editor. Submitted solutions are processed through the AI evaluation workflow.
+
+**Step 5: Feedback Generation**
+
+The platform generates interview scores, performance feedback, and suggestions for improvement.
+
+**Step 6: Interview History**
+
+Completed interview sessions and their associated results are saved in MongoDB for future reference.
+
+---
+
+## 🤖 AI Development Experience – Code0
+
+During the development of this project, I used Code0 as an AI-assisted development tool to support different stages of the software development process.
+
+Code0 helped me explore implementation approaches, improve code structure, understand errors, and accelerate development.
+
+### Specific Tasks Performed Using Code0
+
+1. **React Component Development:** Used Code0 to assist with developing and improving reusable React components and frontend layouts.
+
+2. **Backend API Implementation:** Used Code0 to help implement and understand REST API endpoints using Node.js and Express.js.
+
+3. **Debugging and Error Resolution:** Used Code0 to investigate development errors, understand their root causes, and identify possible solutions.
+
+4. **AI Integration:** Used Code0 to assist with understanding and implementing AI-related workflows, including interview question generation and response evaluation.
+
+5. **Code Review and Optimization:** Used Code0 to review code structure, improve readability, and make the application more modular and maintainable.
+
+### My Experience Using Code0
+
+Using Code0 helped me understand how AI coding assistants can support real-world software development.
+
+I used AI suggestions as development assistance, reviewed the generated code, made necessary modifications, and tested the implementation to understand how different components worked together.
+
+This experience improved my understanding of AI-assisted development, debugging, problem-solving, and code maintainability.
+
+---
+
+## 📸 Screenshots and Demonstration
+
+Add actual screenshots of your running application in the `screenshots/` folder.
+
+### 1. Home Page and Interview Selection
+
+![Home Page](screenshots/home.png)
+
+### 2. Resume Upload and Interview Setup
+
+![Interview Setup](screenshots/interview-setup.png)
+
+### 3. Live Voice Interview with Natalie
+
+![Voice Interview](screenshots/voice-interview.png)
+
+### 4. Coding Environment
+
+![Code Editor](screenshots/code-editor.png)
+
+### 5. AI Feedback and Scorecard
+
+![Feedback](screenshots/feedback.png)
+
+### 6. Interview History
+
+![Interview History](screenshots/interview-history.png)
+
+### Live Application
+
+- [Try the deployed application](https://ai-mock-interview.netlify.app/)
+- [Alternative deployment URL](https://ai-mock-interview-assistant-swart.vercel.app/)
+
+---
+
+## ☁️ Deployment
+
+The application uses separate deployment environments for the frontend, backend, and database.
+
+| Component | Deployment Platform |
+|---|---|
+| Frontend | Vercel / Netlify |
+| Backend | Render |
+| Database | MongoDB Atlas |
+| Source Code | GitHub |
+
+### Frontend Deployment
+
+1. Connect the GitHub repository to Vercel or Netlify.
+2. Set the frontend root directory to `client`.
+3. Configure the environment variable:
+
+```env
+VITE_API_URL=https://your-backend-url/api
+```
+
+4. Build and deploy the frontend.
+
+### Backend Deployment
+
+1. Connect the GitHub repository to Render.
+2. Set the backend root directory to `server`.
+3. Configure the build command:
+
+```bash
+npm install
+```
+
+4. Configure the start command:
+
+```bash
+npm start
+```
+
+5. Add the required environment variables in the Render dashboard.
+6. Deploy the backend.
+
+### Database Deployment
+
+1. Create a MongoDB Atlas cluster.
+2. Configure database access.
+3. Copy the MongoDB connection string.
+4. Add the connection string to the backend environment variables as `MONGO_URI`.
+
+---
+
+## 🧪 Testing
+
+The application can be tested through the following functional areas:
+
+| Test Area | Test Scenario |
+|---|---|
+| Authentication | Register, login, and protected route access |
+| Resume Upload | Upload and process a PDF resume |
+| Interview Setup | Select role and difficulty |
+| AI Questions | Generate personalized interview questions |
+| Voice Interaction | Test speech recognition and voice responses |
+| Code Editor | Write and submit coding solutions |
+| AI Evaluation | Generate feedback and performance scores |
+| Interview History | Retrieve and delete previous sessions |
+
+Run the project's configured test scripts using:
+
+```bash
+npm test
+```
+
+Execute this command in the relevant frontend or backend directory if the corresponding test script is configured in its `package.json`.
+
+---
+
+## 🛠️ Troubleshooting
+
+| Problem | Possible Solution |
+|---|---|
+| MongoDB connection error | Verify the MongoDB connection string and database availability. |
+| Invalid API key | Check the API credentials in the backend `.env` file. |
+| CORS error | Verify frontend and backend origins in the server configuration. |
+| Microphone not working | Allow microphone permissions in your browser. |
+| Voice transcription failure | Check AssemblyAI credentials and network connectivity. |
+| AI interviewer not responding | Verify the Gemini API key and backend logs. |
+| Text-to-Speech failure | Verify the Murf.ai API key and service availability. |
+| Code editor not loading | Check Monaco Editor dependencies and browser console errors. |
+| Interview history not saving | Verify authentication and MongoDB connectivity. |
+
+---
+
+## 🚀 Future Enhancements
+
+The following features are planned for future development:
+
+- Multi-language interview support.
+- Video-based interview recording.
+- Advanced performance analytics and progress tracking.
+- Company-specific interview templates.
+- Real-time collaborative mock interviews.
+- LinkedIn and job-platform integration.
+- Mobile application using React Native.
+- Interview recording and playback.
+
+---
+
+## 👩‍💻 Developer
+
+**Isha Damahe**
+
+GitHub: [Isha851](https://github.com/Isha851)
+
+Project Repository: [AI-Powered Virtual Interview & Skill Assessment Platform](https://github.com/Isha851/AI-Powered-Virtual-Interview-Skill-Assessment-Platform)
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+**Built with ❤️ to help candidates practice, prepare, and improve their interview skills using Artificial Intelligence.**
